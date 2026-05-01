@@ -1,0 +1,124 @@
+.admin-dashboard-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.admin-dashboard-container h2 {
+  margin-bottom: 16px;
+}
+
+.admin-section {
+  background: #fff;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.admin-message {
+  margin-bottom: 12px;
+  padding: 10px 12px;
+  border-radius: 6px;
+}
+
+.admin-message.error {
+  background: #fdf0f0;
+  color: #a32626;
+}
+
+.admin-message.success {
+  background: #edf9f0;
+  color: #1d7a3d;
+}
+
+.business-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.report-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.report-controls select,
+.report-controls input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.report-controls button {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 14px;
+  cursor: pointer;
+  background: #5a67d8;
+  color: #fff;
+}
+
+.business-card {
+  border: 1px solid #e7e7e7;
+  border-radius: 8px;
+  padding: 12px;
+}
+
+.business-label {
+  color: #666;
+  margin-bottom: 6px;
+}
+
+.business-value {
+  font-size: 24px;
+  font-weight: 700;
+}
+
+.category-sales-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.category-sales-list li {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 6px;
+}
+
+.admin-form {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.admin-form input,
+.admin-inline-form input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.admin-form button,
+.admin-inline-form button {
+  border: none;
+  border-radius: 6px;
+  padding: 10px 14px;
+  cursor: pointer;
+  background: #5a67d8;
+  color: #fff;
+}
+
+.admin-inline-form {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.admin-inline-form .danger-button {
+  background: #c53030;
+}
+
